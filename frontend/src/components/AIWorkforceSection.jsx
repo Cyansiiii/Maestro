@@ -173,12 +173,13 @@ const AIWorkforceSection = () => {
             isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'
           }`}
         >
-          <p className="text-lg text-gray-700 mb-4">
+          <p className="text-lg text-gray-300 mb-4">
             Experience the power of autonomous AI collaboration
           </p>
-          <button className="inline-flex items-center gap-2 px-6 py-3 bg-gray-900 text-white rounded-lg hover:bg-gray-800 transition-all duration-300 hover:shadow-xl hover:-translate-y-1 font-semibold">
-            <Sparkles size={20} />
-            See It In Action
+          <button className="inline-flex items-center gap-2 px-8 py-4 bg-gradient-to-r from-blue-600 to-purple-600 text-white rounded-lg hover:from-blue-700 hover:to-purple-700 transition-all duration-300 hover:shadow-2xl hover:shadow-purple-500/50 hover:-translate-y-1 font-semibold relative group overflow-hidden">
+            <span className="absolute inset-0 bg-gradient-to-r from-purple-600 to-blue-600 opacity-0 group-hover:opacity-100 transition-opacity duration-300"></span>
+            <Sparkles size={20} className="relative z-10" />
+            <span className="relative z-10">See It In Action</span>
           </button>
         </div>
       </div>
