@@ -83,16 +83,16 @@ const AIWorkforceSection = () => {
             isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'
           }`}
         >
-          <div className="inline-flex items-center gap-2 px-4 py-2 bg-gradient-to-r from-purple-100 to-blue-100 rounded-full mb-4">
-            <Sparkles className="text-purple-600" size={20} />
-            <span className="text-sm font-semibold text-purple-700">
+          <div className="inline-flex items-center gap-2 px-4 py-2 bg-gradient-to-r from-purple-600 to-blue-600 rounded-full mb-4 shadow-lg shadow-purple-500/50">
+            <Sparkles className="text-white" size={20} />
+            <span className="text-sm font-semibold text-white">
               INTELLIGENT AUTOMATION
             </span>
           </div>
-          <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold text-gray-900 mb-4">
+          <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold text-white mb-4">
             Powered by an Autonomous AI Workforce
           </h2>
-          <p className="text-lg text-gray-600 max-w-3xl mx-auto">
+          <p className="text-lg text-gray-300 max-w-3xl mx-auto">
             See how our team of specialized AI agents turns your simple request into a
             comprehensive solution. Not just one AI, but an entire intelligent workforce
             collaborating in real-time.
