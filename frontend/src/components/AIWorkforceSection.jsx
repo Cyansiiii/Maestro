@@ -1,5 +1,6 @@
 import React, { useEffect, useRef, useState } from 'react';
-import { Zap, Network, Users, Sparkles } from 'lucide-react';
+import { Zap, Network, Users, Sparkles, Brain, Database, Cpu, Rocket } from 'lucide-react';
+import AgentCard from './AgentCard';
 
 const AIWorkforceSection = () => {
   const [isVisible, setIsVisible] = useState(false);
@@ -28,28 +29,32 @@ const AIWorkforceSection = () => {
 
   const workflowSteps = [
     {
-      icon: Zap,
-      number: '1',
+      icon: Brain,
+      number: '01',
       title: 'Orchestration',
-      description: 'Maestro, our AI manager, analyzes your goal and coordinates the entire workflow.'
+      description: 'Maestro, our AI manager, analyzes your goal and coordinates the entire workflow with precision.',
+      tags: ['Strategy', 'Planning', 'Coordination']
     },
     {
       icon: Network,
-      number: '2',
+      number: '02',
       title: 'Analysis & Ideation',
-      description: 'Specialist agents perform deep analysis and brainstorming in parallel.'
+      description: 'Specialist agents perform deep analysis and brainstorming in parallel, generating innovative solutions.',
+      tags: ['Research', 'Innovation', 'Insights']
     },
     {
-      icon: Users,
-      number: '3',
+      icon: Cpu,
+      number: '03',
       title: 'Content Generation',
-      description: 'Your content is crafted, refined, and repurposed for multiple platforms.'
+      description: 'Your content is crafted, refined, and repurposed for multiple platforms with AI precision.',
+      tags: ['Creation', 'Optimization', 'Quality']
     },
     {
-      icon: Sparkles,
-      number: '4',
+      icon: Rocket,
+      number: '04',
       title: 'Final Delivery',
-      description: 'All assets are compiled, saved, and ready for you to use immediately.'
+      description: 'All assets are compiled, validated, and delivered ready for immediate deployment.',
+      tags: ['Deploy', 'Scale', 'Monitor']
     }
   ];
 
