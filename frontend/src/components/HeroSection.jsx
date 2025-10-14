@@ -45,13 +45,13 @@ const HeroSection = () => {
             {/* Partner Logos */}
             <div className="flex items-center gap-4 flex-wrap justify-center">
               {partners.map((partner, index) => {
-                const IconComponent = Icons[partner.logo];
+                const IconComponent = Icons[partner.logo] || Icons.Circle;
                 return (
                   <div
                     key={index}
                     className="flex items-center gap-2 text-gray-500 opacity-70 hover:opacity-100 transition-opacity"
                   >
-                    <IconComponent size={20} />
+                    {IconComponent && <IconComponent size={20} />}
                     <span className="text-sm font-medium">{partner.name}</span>
                   </div>
                 );
