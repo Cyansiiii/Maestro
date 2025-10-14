@@ -94,59 +94,35 @@ const AIWorkforceSection = () => {
 
         {/* Two Column Layout */}
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center max-w-7xl mx-auto">
-          {/* Left Column - Workflow Steps */}
+          {/* Left Column - Workflow Cards */}
           <div
-            className={`space-y-6 transition-all duration-1000 delay-200 ${
+            className={`transition-all duration-1000 delay-200 ${
               isVisible ? 'opacity-100 translate-x-0' : 'opacity-0 -translate-x-8'
             }`}
           >
-            <h3 className="text-2xl sm:text-3xl font-bold text-gray-900 mb-8">
+            <h3 className="text-2xl sm:text-3xl font-bold text-white mb-8">
               How It Works: Your AI Team on Autopilot
             </h3>
             
-            {workflowSteps.map((step, index) => {
-              const IconComponent = step.icon;
-              return (
-                <div
-                  key={index}
-                  className="flex gap-4 p-4 bg-white rounded-xl shadow-sm hover:shadow-md transition-all duration-300 border border-gray-100"
-                  style={{ transitionDelay: `${index * 100}ms` }}
-                >
-                  <div className="flex-shrink-0">
-                    <div className="w-12 h-12 bg-gradient-to-br from-green-100 to-green-50 rounded-lg flex items-center justify-center">
-                      <IconComponent className="text-green-600" size={24} />
-                    </div>
-                  </div>
-                  <div className="flex-1">
-                    <div className="flex items-center gap-2 mb-2">
-                      <span className="inline-flex items-center justify-center w-6 h-6 bg-gray-900 text-white text-xs font-bold rounded-full">
-                        {step.number}
-                      </span>
-                      <h4 className="text-lg font-semibold text-gray-900">
-                        {step.title}
-                      </h4>
-                    </div>
-                    <p className="text-gray-600 text-sm leading-relaxed">
-                      {step.description}
-                    </p>
-                  </div>
-                </div>
-              );
-            })}
+            <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
+              {workflowSteps.map((step, index) => (
+                <AgentCard key={index} agent={step} index={index} />
+              ))}
+            </div>
 
             {/* Stats */}
-            <div className="grid grid-cols-3 gap-4 pt-6">
-              <div className="text-center p-4 bg-gradient-to-br from-green-50 to-white rounded-lg">
-                <div className="text-2xl font-bold text-gray-900">10+</div>
-                <div className="text-sm text-gray-600">AI Agents</div>
+            <div className="grid grid-cols-3 gap-4 mt-8">
+              <div className="text-center p-4 bg-gradient-to-br from-gray-900 to-gray-800 border border-blue-500/30 rounded-lg hover:border-blue-500 transition-colors duration-300">
+                <div className="text-2xl font-bold text-transparent bg-clip-text bg-gradient-to-r from-blue-400 to-green-400">10+</div>
+                <div className="text-sm text-gray-400">AI Agents</div>
               </div>
-              <div className="text-center p-4 bg-gradient-to-br from-blue-50 to-white rounded-lg">
-                <div className="text-2xl font-bold text-gray-900">100%</div>
-                <div className="text-sm text-gray-600">Automated</div>
+              <div className="text-center p-4 bg-gradient-to-br from-gray-900 to-gray-800 border border-purple-500/30 rounded-lg hover:border-purple-500 transition-colors duration-300">
+                <div className="text-2xl font-bold text-transparent bg-clip-text bg-gradient-to-r from-purple-400 to-blue-400">100%</div>
+                <div className="text-sm text-gray-400">Automated</div>
               </div>
-              <div className="text-center p-4 bg-gradient-to-br from-purple-50 to-white rounded-lg">
-                <div className="text-2xl font-bold text-gray-900">24/7</div>
-                <div className="text-sm text-gray-600">Available</div>
+              <div className="text-center p-4 bg-gradient-to-br from-gray-900 to-gray-800 border border-green-500/30 rounded-lg hover:border-green-500 transition-colors duration-300">
+                <div className="text-2xl font-bold text-transparent bg-clip-text bg-gradient-to-r from-green-400 to-blue-400">24/7</div>
+                <div className="text-sm text-gray-400">Available</div>
               </div>
             </div>
           </div>
