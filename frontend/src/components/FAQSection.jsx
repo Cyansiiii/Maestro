@@ -48,7 +48,7 @@ const FAQSection = () => {
             Frequently Asked Questions
           </h2>
           <p className="text-lg text-gray-600 max-w-2xl mx-auto">
-            Find answers to common questions about Custo CRM
+            Find answers to common questions about Maestro CRM
           </p>
         </div>
 

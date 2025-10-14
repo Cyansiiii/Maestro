@@ -8,7 +8,7 @@ const Footer = () => {
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8 mb-12">
           {/* Company Info */}
           <div>
-            <h3 className="text-2xl font-bold mb-4">Custo</h3>
+            <h3 className="text-2xl font-bold mb-4">Maestro</h3>
             <p className="text-gray-400 leading-relaxed">
               Empowering businesses with intelligent CRM solutions. We help you build
               stronger customer relationships and grow faster.
@@ -133,7 +133,7 @@ const Footer = () => {
         <div className="border-t border-gray-800 pt-8">
           <div className="flex flex-col sm:flex-row justify-between items-center gap-4">
             <p className="text-gray-400 text-sm">
-              © 2025 Custo CRM. All rights reserved.
+              © 2025 Maestro CRM. All rights reserved.
             </p>
             <div className="flex gap-6 text-sm">
               <a href="#" className="text-gray-400 hover:text-white transition-colors">

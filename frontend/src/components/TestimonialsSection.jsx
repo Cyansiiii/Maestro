@@ -56,7 +56,7 @@ const TestimonialsSection = () => {
             Real Stories from Real Users
           </h2>
           <p className="text-lg text-gray-600 max-w-2xl mx-auto">
-            See what our customers have to say about their experience with Custo CRM
+            See what our customers have to say about their experience with Maestro CRM
           </p>
         </div>
 

@@ -42,10 +42,10 @@ const CTASection = () => {
           }`}
         >
           <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold text-gray-900 mb-6">
-            Start Growing with Custo Now
+            Start Growing with Maestro Now
           </h2>
           <p className="text-lg sm:text-xl text-gray-800 mb-8">
-            Join thousands of businesses that use Custo to grow their revenue.
+            Join thousands of businesses that use Maestro to grow their revenue.
           </p>
           <Button
             size="lg"

@@ -29,7 +29,7 @@ const ChatBubble = () => {
             height="100%"
             frameBorder="0"
             allow="microphone"
-            title="Custo AI Assistant"
+            title="Maestro AI Assistant"
             className="w-full h-full"
           />
         </div>

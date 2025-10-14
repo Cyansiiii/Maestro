@@ -79,7 +79,7 @@ const HeroSection = () => {
           <div className="bg-white rounded-2xl shadow-2xl overflow-hidden border border-gray-200 hover:shadow-3xl transition-shadow duration-300">
             <img
               src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=1200&h=700&fit=crop"
-              alt="Custo CRM Dashboard"
+              alt="Maestro CRM Dashboard"
               className="w-full h-auto"
             />
           </div>

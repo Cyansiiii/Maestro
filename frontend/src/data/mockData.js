@@ -1,4 +1,4 @@
-// Mock data for Custo CRM Landing Page
+// Mock data for Maestro CRM Landing Page
 
 export const testimonials = [
   {
@@ -6,7 +6,7 @@ export const testimonials = [
     name: "Sarah Johnson",
     title: "CEO, TechStart Inc",
     image: "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=150&h=150&fit=crop",
-    quote: "Custo CRM transformed how we manage our customer relationships. Our sales cycle improved by 35% in just 3 months.",
+    quote: "Maestro CRM transformed how we manage our customer relationships. Our sales cycle improved by 35% in just 3 months.",
     rating: 5
   },
   {
@@ -30,7 +30,7 @@ export const testimonials = [
     name: "David Park",
     title: "Founder, StartupLab",
     image: "https://images.unsplash.com/photo-1629425733761-caae3b5f2e50?w=150&h=150&fit=crop",
-    quote: "Custo's analytics give us insights we never had before. It's like having a data scientist on our team.",
+    quote: "Maestro's analytics give us insights we never had before. It's like having a data scientist on our team.",
     rating: 5
   }
 ];
@@ -38,22 +38,22 @@ export const testimonials = [
 export const faqs = [
   {
     id: 1,
-    question: "What is Custo CRM?",
-    answer: "Custo is a comprehensive customer relationship management platform designed to help growing businesses manage their sales, marketing, and customer support in one unified system."
+    question: "What is Maestro CRM?",
+    answer: "Maestro is a comprehensive customer relationship management platform designed to help growing businesses manage their sales, marketing, and customer support in one unified system."
   },
   {
     id: 2,
-    question: "How much does Custo cost?",
+    question: "How much does Maestro cost?",
     answer: "We offer flexible pricing plans starting from $29/month for small teams up to enterprise solutions. All plans include a 14-day free trial with no credit card required."
   },
   {
     id: 3,
-    question: "Can I integrate Custo with my existing tools?",
-    answer: "Yes! Custo integrates seamlessly with over 100+ popular tools including Google Workspace, Slack, Mailchimp, and many more."
+    question: "Can I integrate Maestro with my existing tools?",
+    answer: "Yes! Maestro integrates seamlessly with over 100+ popular tools including Google Workspace, Slack, Mailchimp, and many more."
   },
   {
     id: 4,
-    question: "Is my data secure with Custo?",
+    question: "Is my data secure with Maestro?",
     answer: "Absolutely. We use bank-level encryption, regular security audits, and comply with GDPR, SOC 2, and other international data protection standards."
   },
   {
@@ -87,7 +87,7 @@ export const features = [
     id: 1,
     tag: "ANALYTICS",
     title: "Unleash Your Business Like Never Before",
-    description: "Custo provides you with the data you need to make smarter business decisions. Track your sales pipeline, monitor team performance, and identify growth opportunities with powerful analytics and reporting tools.",
+    description: "Maestro provides you with the data you need to make smarter business decisions. Track your sales pipeline, monitor team performance, and identify growth opportunities with powerful analytics and reporting tools.",
     image: "https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=600&h=400&fit=crop",
     reverse: false
   },
@@ -103,7 +103,7 @@ export const features = [
     id: 3,
     tag: "INTEGRATIONS",
     title: "Manage G-Suite Without Leaving Your CRM",
-    description: "Connect your Google account to manage your emails, calendar, and contacts directly from Custo. Seamlessly sync your workflow and never miss an important message or meeting again.",
+    description: "Connect your Google account to manage your emails, calendar, and contacts directly from Maestro. Seamlessly sync your workflow and never miss an important message or meeting again.",
     image: "https://images.unsplash.com/photo-1704642602624-65486ccd2c17?w=600&h=400&fit=crop",
     reverse: false
   }
